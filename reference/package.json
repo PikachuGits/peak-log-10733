@@ -1,0 +1,22 @@
+{
+  "name": "peak-log-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "preview": "node tools/serve.mjs",
+    "dev": "npm run build && npm run preview",
+    "test": "node ../rubric/test.mjs && node ../rubric/audit.mjs",
+    "replay": "node ../rubric/test.mjs core",
+    "fault": "node ../rubric/test.mjs stale",
+    "fault:row": "node ../rubric/test.mjs bad",
+    "audit:files": "node ../rubric/audit.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}

@@ -1,0 +1,15 @@
+
+> peak-log-demo@1.0.0 fault
+> node ../rubric/test.mjs stale
+
+stale Chromium 160.0.8195.19 DPR 1 · file:// · offline
+1280 离线重建 1 R02 42 刷新前高次数 2 旗标 R02/R05
+1280 离线重建 2 R02 46 刷新前高次数 1 旗标 R02
+Error: F3 CSV R02 最高点 期望 "46" 实际 "42"
+    at check (file://PACKAGE/rubric/test.mjs:24:18)
+    at csv (file://PACKAGE/rubric/test.mjs:90:53)
+    at async file://PACKAGE/rubric/test.mjs:106:9
+    at async page (file://PACKAGE/rubric/test.mjs:51:5)
+    at async core (file://PACKAGE/rubric/test.mjs:100:5)
+    at async file://PACKAGE/rubric/test.mjs:220:6
+Exit code 1

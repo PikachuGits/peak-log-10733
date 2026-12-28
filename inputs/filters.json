@@ -1,0 +1,8 @@
+[
+  {"action":"all","ids":["R01","R02","R03","R04","R05"]},
+  {"action":"toggle R02","ids":["R01","R03","R04","R05"]},
+  {"action":"toggle R01","ids":["R03","R04","R05"]},
+  {"action":"toggle R05","ids":["R03","R04"]},
+  {"action":"none","ids":[]},
+  {"action":"all","ids":["R01","R02","R03","R04","R05"]}
+]

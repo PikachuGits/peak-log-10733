@@ -1,0 +1,7 @@
+{
+ "original": {"count":2,"flags":["R02","R05"],"stairs":[40,42,42,42,45],"prior":[null,40,42,42,42]},
+ "edited": {"count":1,"flags":["R02"],"stairs":[40,46,46,46,46],"prior":[null,40,46,46,46]},
+ "reverse": {"count":2,"flags":["R02","R05"],"stairs":[40,42,42,42,45],"prior":[null,40,42,42,42]},
+ "ties": {"count":0,"flags":[],"stairs":[42,42,42,42,42],"prior":[null,42,42,42,42]},
+ "filterCounts":[2,2,1,0,null,2]
+}

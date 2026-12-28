@@ -1,0 +1,876 @@
+[
+  {
+    "key": "V1",
+    "action": "rebuild 视口与内容",
+    "width": 1280,
+    "expected": {
+      "issues": [],
+      "overflow": 0,
+      "columns": "grid"
+    },
+    "actual": {
+      "issues": [],
+      "overflow": 0,
+      "columns": "grid"
+    },
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "Q1",
+    "action": "独立重建 1 独立答案表",
+    "width": 1280,
+    "expected": {
+      "count": 2,
+      "flags": [
+        "R02",
+        "R05"
+      ],
+      "stairs": [
+        40,
+        42,
+        42,
+        42,
+        45
+      ],
+      "prior": [
+        null,
+        40,
+        42,
+        42,
+        42
+      ]
+    },
+    "actual": {
+      "count": 2,
+      "flags": [
+        "R02",
+        "R05"
+      ],
+      "stairs": [
+        40,
+        42,
+        42,
+        42,
+        45
+      ],
+      "prior": [
+        null,
+        40,
+        42,
+        42,
+        42
+      ]
+    },
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "Q2",
+    "action": "独立重建 1 次数、单位与旗标",
+    "width": 1280,
+    "expected": [
+      "2",
+      "次",
+      [
+        "R02",
+        "R05"
+      ]
+    ],
+    "actual": [
+      "2",
+      "次",
+      [
+        "R02",
+        "R05"
+      ]
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F1",
+    "action": "独立重建 1 表格、筛选与编号",
+    "width": 1280,
+    "expected": [
+      [
+        [
+          "R01",
+          "R01",
+          "1",
+          "40",
+          "—",
+          "基准"
+        ],
+        [
+          "R02",
+          "R02",
+          "2",
+          "42",
+          "40",
+          "新高"
+        ],
+        [
+          "R03",
+          "R03",
+          "3",
+          "42",
+          "42",
+          "持平"
+        ],
+        [
+          "R04",
+          "R04",
+          "4",
+          "41",
+          "42",
+          "未突破"
+        ],
+        [
+          "R05",
+          "R05",
+          "5",
+          "45",
+          "42",
+          "新高"
+        ]
+      ],
+      [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05"
+      ]
+    ],
+    "actual": [
+      [
+        [
+          "R01",
+          "R01",
+          "1",
+          "40",
+          "—",
+          "基准"
+        ],
+        [
+          "R02",
+          "R02",
+          "2",
+          "42",
+          "40",
+          "新高"
+        ],
+        [
+          "R03",
+          "R03",
+          "3",
+          "42",
+          "42",
+          "持平"
+        ],
+        [
+          "R04",
+          "R04",
+          "4",
+          "41",
+          "42",
+          "未突破"
+        ],
+        [
+          "R05",
+          "R05",
+          "5",
+          "45",
+          "42",
+          "新高"
+        ]
+      ],
+      [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05"
+      ]
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "Q3",
+    "action": "独立重建 1 实际 SVG 坐标和标值",
+    "width": 1280,
+    "expected": [
+      [
+        [
+          "R01",
+          1,
+          40
+        ],
+        [
+          "R02",
+          2,
+          42
+        ],
+        [
+          "R03",
+          3,
+          42
+        ],
+        [
+          "R04",
+          4,
+          41
+        ],
+        [
+          "R05",
+          5,
+          45
+        ]
+      ],
+      [
+        40,
+        42,
+        42,
+        41,
+        45
+      ],
+      [
+        40,
+        42,
+        42,
+        42,
+        45
+      ],
+      true
+    ],
+    "actual": [
+      [
+        [
+          "R01",
+          1,
+          40
+        ],
+        [
+          "R02",
+          2,
+          42
+        ],
+        [
+          "R03",
+          3,
+          42
+        ],
+        [
+          "R04",
+          4,
+          41
+        ],
+        [
+          "R05",
+          5,
+          45
+        ]
+      ],
+      [
+        40,
+        42,
+        42,
+        41,
+        45
+      ],
+      [
+        40,
+        42,
+        42,
+        42,
+        45
+      ],
+      true
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F2",
+    "action": "独立重建 1 数据与空态",
+    "width": 1280,
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "rows 下载格式与条数",
+    "width": 1280,
+    "expected": [
+      "peak-log.csv",
+      "编号,时段号,最高点",
+      true,
+      5
+    ],
+    "actual": [
+      "peak-log.csv",
+      "编号,时段号,最高点",
+      true,
+      5
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R01 id",
+    "width": 1280,
+    "expected": "R01",
+    "actual": "R01",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R01 时段号",
+    "width": 1280,
+    "expected": "1",
+    "actual": "1",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R01 最高点",
+    "width": 1280,
+    "expected": "40",
+    "actual": "40",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R02 id",
+    "width": 1280,
+    "expected": "R02",
+    "actual": "R02",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R02 时段号",
+    "width": 1280,
+    "expected": "2",
+    "actual": "2",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R02 最高点",
+    "width": 1280,
+    "expected": "42",
+    "actual": "42",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R03 id",
+    "width": 1280,
+    "expected": "R03",
+    "actual": "R03",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R03 时段号",
+    "width": 1280,
+    "expected": "3",
+    "actual": "3",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R03 最高点",
+    "width": 1280,
+    "expected": "42",
+    "actual": "42",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R04 id",
+    "width": 1280,
+    "expected": "R04",
+    "actual": "R04",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R04 时段号",
+    "width": 1280,
+    "expected": "4",
+    "actual": "4",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R04 最高点",
+    "width": 1280,
+    "expected": "41",
+    "actual": "41",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R05 id",
+    "width": 1280,
+    "expected": "R05",
+    "actual": "R05",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R05 时段号",
+    "width": 1280,
+    "expected": "5",
+    "actual": "5",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R05 最高点",
+    "width": 1280,
+    "expected": "45",
+    "actual": "45",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-1/1280-rebuild.png"
+  },
+  {
+    "key": "V1",
+    "action": "rebuild 视口与内容",
+    "width": 1280,
+    "expected": {
+      "issues": [],
+      "overflow": 0,
+      "columns": "grid"
+    },
+    "actual": {
+      "issues": [],
+      "overflow": 0,
+      "columns": "grid"
+    },
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "Q1",
+    "action": "独立重建 2 独立答案表",
+    "width": 1280,
+    "expected": {
+      "count": 1,
+      "flags": [
+        "R02"
+      ],
+      "stairs": [
+        40,
+        46,
+        46,
+        46,
+        46
+      ],
+      "prior": [
+        null,
+        40,
+        46,
+        46,
+        46
+      ]
+    },
+    "actual": {
+      "count": 1,
+      "flags": [
+        "R02"
+      ],
+      "stairs": [
+        40,
+        46,
+        46,
+        46,
+        46
+      ],
+      "prior": [
+        null,
+        40,
+        46,
+        46,
+        46
+      ]
+    },
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "Q2",
+    "action": "独立重建 2 次数、单位与旗标",
+    "width": 1280,
+    "expected": [
+      "1",
+      "次",
+      [
+        "R02"
+      ]
+    ],
+    "actual": [
+      "1",
+      "次",
+      [
+        "R02"
+      ]
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F1",
+    "action": "独立重建 2 表格、筛选与编号",
+    "width": 1280,
+    "expected": [
+      [
+        [
+          "R01",
+          "R01",
+          "1",
+          "40",
+          "—",
+          "基准"
+        ],
+        [
+          "R02",
+          "R02",
+          "2",
+          "46",
+          "40",
+          "新高"
+        ],
+        [
+          "R03",
+          "R03",
+          "3",
+          "42",
+          "46",
+          "未突破"
+        ],
+        [
+          "R04",
+          "R04",
+          "4",
+          "41",
+          "46",
+          "未突破"
+        ],
+        [
+          "R05",
+          "R05",
+          "5",
+          "45",
+          "46",
+          "未突破"
+        ]
+      ],
+      [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05"
+      ]
+    ],
+    "actual": [
+      [
+        [
+          "R01",
+          "R01",
+          "1",
+          "40",
+          "—",
+          "基准"
+        ],
+        [
+          "R02",
+          "R02",
+          "2",
+          "46",
+          "40",
+          "新高"
+        ],
+        [
+          "R03",
+          "R03",
+          "3",
+          "42",
+          "46",
+          "未突破"
+        ],
+        [
+          "R04",
+          "R04",
+          "4",
+          "41",
+          "46",
+          "未突破"
+        ],
+        [
+          "R05",
+          "R05",
+          "5",
+          "45",
+          "46",
+          "未突破"
+        ]
+      ],
+      [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05"
+      ]
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "Q3",
+    "action": "独立重建 2 实际 SVG 坐标和标值",
+    "width": 1280,
+    "expected": [
+      [
+        [
+          "R01",
+          1,
+          40
+        ],
+        [
+          "R02",
+          2,
+          46
+        ],
+        [
+          "R03",
+          3,
+          42
+        ],
+        [
+          "R04",
+          4,
+          41
+        ],
+        [
+          "R05",
+          5,
+          45
+        ]
+      ],
+      [
+        40,
+        46,
+        42,
+        41,
+        45
+      ],
+      [
+        40,
+        46,
+        46,
+        46,
+        46
+      ],
+      true
+    ],
+    "actual": [
+      [
+        [
+          "R01",
+          1,
+          40
+        ],
+        [
+          "R02",
+          2,
+          46
+        ],
+        [
+          "R03",
+          3,
+          42
+        ],
+        [
+          "R04",
+          4,
+          41
+        ],
+        [
+          "R05",
+          5,
+          45
+        ]
+      ],
+      [
+        40,
+        46,
+        42,
+        41,
+        45
+      ],
+      [
+        40,
+        46,
+        46,
+        46,
+        46
+      ],
+      true
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F2",
+    "action": "独立重建 2 数据与空态",
+    "width": 1280,
+    "expected": [
+      false,
+      false
+    ],
+    "actual": [
+      false,
+      false
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "rows 下载格式与条数",
+    "width": 1280,
+    "expected": [
+      "peak-log.csv",
+      "编号,时段号,最高点",
+      true,
+      5
+    ],
+    "actual": [
+      "peak-log.csv",
+      "编号,时段号,最高点",
+      true,
+      5
+    ],
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R01 id",
+    "width": 1280,
+    "expected": "R01",
+    "actual": "R01",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R01 时段号",
+    "width": 1280,
+    "expected": "1",
+    "actual": "1",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R01 最高点",
+    "width": 1280,
+    "expected": "40",
+    "actual": "40",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R02 id",
+    "width": 1280,
+    "expected": "R02",
+    "actual": "R02",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R02 时段号",
+    "width": 1280,
+    "expected": "2",
+    "actual": "2",
+    "pass": true,
+    "result": "是",
+    "evidence": "replay-2/1280-rebuild.png"
+  },
+  {
+    "key": "F3",
+    "action": "CSV R02 最高点",
+    "width": 1280,
+    "expected": "46",
+    "actual": "42",
+    "pass": false,
+    "result": "否",
+    "evidence": "replay-2/1280-rebuild.png"
+  }
+]

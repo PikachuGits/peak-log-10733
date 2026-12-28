@@ -1,0 +1,17 @@
+
+> peak-log-demo@1.0.0 fault:row
+> node ../rubric/test.mjs bad
+
+file://PACKAGE/reference/tools/build.mjs:11
+   const fail=(k,msg)=>{throw Error('rows.json 第'+(i+1)+'行 '+k+' '+msg)}
+                              ^
+
+Error: rows.json 第3行 最高点 缺失
+    at fail (file://PACKAGE/reference/tools/build.mjs:11:31)
+    at validate (file://PACKAGE/reference/tools/build.mjs:13:35)
+    at build (file://PACKAGE/reference/tools/build.mjs:27:2)
+    at async file://PACKAGE/reference/tools/build.mjs:39:2
+
+Node.js v22.22.3
+
+Exit code 1

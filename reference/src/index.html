@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模拟日内突破格 · PEAK LOG</title><link rel="icon" href="data:,">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap"><b>@@MARK@@ PEAK LOG</b><span class="station">峰值记录台</span><span class="mode">离线模拟</span></div></header>
+<main class="wrap">
+ <section class="intro">
+  <div><h1>模拟日内突破格</h1><p>逐格回放合成点数，找出严格超过此前纪录的时段。</p></div>
+  <div class="actions">
+   <button id="reset"><svg viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 3 8"/></svg>重置</button>
+   <button id="csv"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 CSV</button>
+  </div>
+ </section>
+ <section class="filters" aria-label="时段筛选">
+   <div class="selector"><b>时段筛选</b><button id="all">全选</button><button id="none">清空</button></div>
+   <div id="choices" role="group" aria-label="切换时段"></div>
+   <span id="stat" aria-live="polite"></span>
+ </section>
+ <div class="layout">
+  <section class="score">
+    <div><h2>刷新前高次数</h2><div class="number"><output id="count"></output><span>次</span></div><p id="summary"></p></div>
+    <div class="medal">@@MEDAL@@</div>
+  </section>
+  <section class="plotcard">
+   <div class="chart-head"><h2>高点阶梯图</h2><div class="legend"><span>纪录线</span><span>最高点</span><span>新高</span></div></div>
+   <div id="scene">
+     <div class="sky">@@SCENERY@@</div>
+     <svg id="plot" role="group" aria-label="时段最高点，左右方向键逐格选择"></svg>
+     <div id="hover" hidden></div>
+     <div id="empty" hidden><b>未选择时段</b><p>点选上方时段，或恢复全选</p></div>
+   </div>
+   <div class="transport">
+    <button id="play"><i></i><span>播放</span></button>
+    <button id="next" title="下一格"><svg viewBox="0 0 16 16"><path d="M2 2v12l9-6zM12 2h2v12h-2z"/></svg>下一格</button>
+    <div id="progress" aria-live="polite"></div>
+   </div>
+  </section>
+  <section class="detail" aria-live="polite">
+    <div class="split"><h2>选中记录</h2><span id="status"></span></div>
+    <div class="where"><strong id="period"></strong><code id="id"></code></div>
+    <div class="metrics">
+     <div>最高点<b id="current"></b></div>
+     <div>先前纪录<b id="prior"></b></div>
+     <div>超出点数<b id="gain"></b></div>
+    </div>
+    <p id="detail"></p>
+  </section>
+ </div>
+ <section class="ledger">
+  <div class="split"><h2>时段明细</h2><p id="instruction">点击编号定位图点，点击铅笔修改最高点</p></div>
+  <table id="table">
+   <thead><tr><th>编号</th><th>时段号</th><th>最高点</th><th>先前纪录</th><th>状态</th></tr></thead><tbody></tbody>
+  </table>
+  <p id="noRows" hidden>暂无记录</p>
+ </section>
+ <footer>合成数据 · 第一格只作基准，持平不计为新高。<span>PEAK LOG　/　01</span></footer>
+</main>
+<dialog id="editor">
+ <form novalidate>
+  <h2>修改最高点</h2>
+  <p id="editing"></p>
+  <label for="high">最高点（0 至 999 的整数）</label>
+  <input id="high" inputmode="numeric" maxlength="12" aria-describedby="error" autocomplete="off" autofocus>
+  <div id="error" role="alert"></div>
+  <div class="actions"><button id="cancel" type="button">取消</button><button id="apply" type="submit">确认修改</button></div>
+ </form>
+</dialog>
+<script type="application/json" id="source">@@ROWS@@</script><script>@@SCRIPT@@</script>
+</body>
+</html>
